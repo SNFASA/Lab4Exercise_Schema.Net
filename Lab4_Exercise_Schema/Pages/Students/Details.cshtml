@@ -1,0 +1,23 @@
+﻿@page "{id:int}"
+@model Lab4_Exercise_Schema.Pages.Students.DetailsModel
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<h1 class="mb-4">Student Details</h1>
+<div class="card shadow-sm">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">NIM</dt>
+            <dd class="col-sm-9">@Model.Student.Nim</dd>
+            <dt class="col-sm-3">Name</dt>
+            <dd class="col-sm-9">@Model.Student.Name</dd>
+            <dt class="col-sm-3">Program Study</dt>
+            <dd class="col-sm-9">@Model.Student.ProgramStudy</dd>
+            <dt class="col-sm-3">Email</dt>
+            <dd class="col-sm-9">@Model.Student.Email</dd>
+        </dl>
+        <a asp-page="./Edit" asp-route-id="@Model.Student.Id" class="btn btn-warning">Edit</a>
+        <a asp-page="./Index" class="btn btn-secondary">Back</a>
+    </div>
+</div>

@@ -1,0 +1,39 @@
+﻿@page
+@model Lab4_Exercise_Schema.Pages.Students.CreateModel
+@{
+    ViewData["Title"] = "Create Student";
+}
+
+<h1 class="mb-4">Create Student</h1>
+<div class="card shadow-sm">
+    <div class="card-body">
+        <form method="post">
+            <div class="mb-3">
+                <label asp-for="Student.Nim" class="form-label"></label>
+                <input asp-for="Student.Nim" class="form-control" />
+                <span asp-validation-for="Student.Nim" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Student.Name" class="form-label"></label>
+                <input asp-for="Student.Name" class="form-control" />
+                <span asp-validation-for="Student.Name" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Student.ProgramStudy" class="form-label"></label>
+                <input asp-for="Student.ProgramStudy" class="form-control" />
+                <span asp-validation-for="Student.ProgramStudy" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Student.Email" class="form-label"></label>
+                <input asp-for="Student.Email" class="form-control" />
+                <span asp-validation-for="Student.Email" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-success">Save</button>
+            <a asp-page="./Index" class="btn btn-secondary">Back</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
